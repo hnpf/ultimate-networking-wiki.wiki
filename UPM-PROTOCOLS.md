@@ -1,28 +1,17 @@
    The Ultimate Protocol Megalist (UPL) by HNPF
 
 
-         ###  Internet & Web Protocols
+### Internet & Web Protocols
 
-
-
-    HTTP (Hypertext Transfer Protocol) – web browsing
-
-    HTTPS (HTTP Secure) – encrypted web browsing
-
-    FTP (File Transfer Protocol) – transfers files
-
-    SFTP (Secure File Transfer Protocol) – secure FTP
-
-    TFTP (Trivial File Transfer Protocol) – simple file transfers, no auth
-
-    WebDAV (Web Distributed Authoring and Versioning) – remote file editing over HTTP
-
-    Gopher – early alternative to HTTP
-
-    SPDY – experimental faster HTTP (replaced by HTTP/2)
-
-    QUIC – modern fast internet transport protocol (used by HTTP/3)
-
+- **HTTP (Hypertext Transfer Protocol)** – web browsing
+- **HTTPS (HTTP Secure)** – encrypted web browsing
+- **FTP (File Transfer Protocol)** – transfers files
+- **SFTP (Secure File Transfer Protocol)** – secure FTP
+- **TFTP (Trivial File Transfer Protocol)** – simple file transfers, no auth
+- **WebDAV (Web Distributed Authoring and Versioning)** – remote file editing over HTTP
+- **Gopher** – early alternative to HTTP
+- **SPDY** – experimental faster HTTP (replaced by HTTP/2)
+- **QUIC** – modern fast internet transport protocol (used by HTTP/3)
 
 
          ###  Network & Transport Protocols
