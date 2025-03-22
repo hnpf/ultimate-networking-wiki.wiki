@@ -19,7 +19,7 @@ Ever struggled to remember what **OSPF** does? Ever wondered why **IPv5 never ex
 -  **Healthcare & Medical** – HL7, DICOM, FHIR  
 -  **Weird & Experimental** – IPv9 rumors, IP over Pigeons  
 
-📖 **Explore the Wiki** by clicking on a category above or searching for a specific protocol!  
+ **Explore the Wiki** by clicking on a category above or searching for a specific protocol!  
 
 ###  How to Contribute  
 - Found a missing protocol? Add it!  
