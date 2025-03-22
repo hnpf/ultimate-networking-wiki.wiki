@@ -1,50 +1,79 @@
    The Ultimate Protocol Megalist (UPL) by HNPF
 
 
-### Internet & Web Protocols
+## Internet & Web Protocols
 
-- **HTTP (Hypertext Transfer Protocol)** – web browsing
-- **HTTPS (HTTP Secure)** – encrypted web browsing
-- **FTP (File Transfer Protocol)** – transfers files
-- **SFTP (Secure File Transfer Protocol)** – secure FTP
-- **TFTP (Trivial File Transfer Protocol)** – simple file transfers, no auth
-- **WebDAV (Web Distributed Authoring and Versioning)** – remote file editing over HTTP
-- **Gopher** – early alternative to HTTP
-- **SPDY** – experimental faster HTTP (replaced by HTTP/2)
-- **QUIC** – modern fast internet transport protocol (used by HTTP/3)
+### HTTP
+- **Hypertext Transfer Protocol** – web browsing
 
+### HTTPS
+- **HTTP Secure** – encrypted web browsing
 
-         ###  Network & Transport Protocols
+### FTP
+- **File Transfer Protocol** – transfers files
 
+### SFTP
+- **Secure File Transfer Protocol** – secure FTP
 
+### TFTP
+- **Trivial File Transfer Protocol** – simple file transfers, no auth
 
-    TCP (Transmission Control Protocol) – reliable data transfer
+### WebDAV
+- **Web Distributed Authoring and Versioning** – remote file editing over HTTP
 
-    UDP (User Datagram Protocol) – fast, unreliable data transfer
+### Gopher
+- early alternative to HTTP
 
-    IP (Internet Protocol) – moves data across networks
+### SPDY
+- experimental faster HTTP (replaced by HTTP/2)
 
-    ICMP (Internet Control Message Protocol) – error messages (ping)
-
-    IGMP (Internet Group Management Protocol) – manages multicast groups
-
-    ARP (Address Resolution Protocol) – finds MAC addresses from IPs
-
-    RARP (Reverse ARP) – finds IPs from MAC addresses
-
-    DHCP (Dynamic Host Configuration Protocol) – assigns IP addresses
-
-    BOOTP (Bootstrap Protocol) – older version of DHCP
-
-    NDP (Neighbor Discovery Protocol) – IPv6 version of ARP
-
-    LLDP (Link Layer Discovery Protocol) – network device discovery
-
-    EAP (Extensible Authentication Protocol) – framework for authentication
+### QUIC
+- modern fast internet transport protocol (used by HTTP/3)
 
 
 
-       ###  A lot of Security & Encryption Protocols
+## Network & Transport Protocols
+
+### TCP
+- **Transmission Control Protocol** – reliable data transfer
+
+### UDP
+- **User Datagram Protocol** – fast, unreliable data transfer
+
+### IP
+- **Internet Protocol** – moves data across networks
+
+### ICMP
+- **Internet Control Message Protocol** – error messages (ping)
+
+### IGMP
+- **Internet Group Management Protocol** – manages multicast groups
+
+### ARP
+- **Address Resolution Protocol** – finds MAC addresses from IPs
+
+### RARP
+- **Reverse ARP** – finds IPs from MAC addresses
+
+### DHCP
+- **Dynamic Host Configuration Protocol** – assigns IP addresses
+
+### BOOTP
+- **Bootstrap Protocol** – older version of DHCP
+
+### NDP
+- **Neighbor Discovery Protocol** – IPv6 version of ARP
+
+### LLDP
+- **Link Layer Discovery Protocol** – network device discovery
+
+### EAP
+- **Extensible Authentication Protocol** – framework for authentication
+
+
+
+
+       ##  A lot of Security & Encryption Protocols
 
 
 
