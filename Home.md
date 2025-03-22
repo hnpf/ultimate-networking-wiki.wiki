@@ -21,10 +21,10 @@ Ever struggled to remember what **OSPF** does? Ever wondered why **IPv5 never ex
 
 📖 **Explore the Wiki** by clicking on a category above or searching for a specific protocol!  
 
-### 🛠️ How to Contribute  
+###  How to Contribute  
 - Found a missing protocol? Add it!  
 - Wanna improve a description? Edit it!  
 - Have cool insights or fun facts? Share them!  
 Check out the **[Contributing Guide](contributing.md)** to learn how to submit changes.  
 
-🚀 **Let’s build the ultimate networking knowledge base together!** 🕸️  
+ **Let’s build the ultimate networking knowledge base together!** 🕸️  
