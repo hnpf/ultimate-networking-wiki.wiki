@@ -5,7 +5,7 @@ Welcome to my **detailed** protocol wiki! This is your **guide** to every import
 ### 📌 Why Does This Exist?
 Ever struggled to remember what **OSPF** does? Ever wondered why **IPv5 never existed**? Ever wanted to flex **deep networking knowledge** on your friends? This wiki can help a TON!  
 
-###  [Protocol](https://github.com/hnpf/ultimate-networking-wiki/wiki/UPM-PROTOCOLS#network--transport-protocols-tcp)
+### You can find the protocol [here.](https://github.com/hnpf/ultimate-networking-wiki/wiki/UPM-PROTOCOLS#network--transport-protocols-tcp)
 
  **Explore the Wiki** by clicking on a category above or searching for a specific protocol!  
 
@@ -15,4 +15,4 @@ Ever struggled to remember what **OSPF** does? Ever wondered why **IPv5 never ex
 - Have cool insights or fun facts? Share them!  
 Check out the **[Contributing Guide](contributing.md)** to learn how to submit changes.  
 
- **Let’s build the ultimate networking knowledge base together!** 🕸️  
+ **lets build the best networking knowledge base!** 🕸️  
